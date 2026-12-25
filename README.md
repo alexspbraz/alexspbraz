@@ -4,7 +4,7 @@
 
 <a href="https://alexandre-braz.vercel.app/"><img src="portfolio.svg" height="36" alt="Portfolio"></a> &nbsp; <a href="https://ko-fi.com/alexquack"><img src="kofi.png" height="36" alt="Buy me a coffee on Ko-fi"></a>
 
-Desktop apps, FiveM tools and a homelab. Based in Portugal.
+I make desktop apps and FiveM tools, and I run a homelab. Based in Portugal.
 
 </div>
 
@@ -14,7 +14,7 @@ Desktop apps, FiveM tools and a homelab. Based in Portugal.
 
 ## [QuackTV](https://github.com/alexspbraz/QuackTV)
 
-IPTV player with a TV guide for Windows and Android. You bring the playlist.
+IPTV player with a TV guide, for Windows and Android. You bring the playlist.
 
 <br>
 
@@ -22,7 +22,7 @@ IPTV player with a TV guide for Windows and Android. You bring the playlist.
 
 ## [QuackDroid](https://github.com/alexspbraz/QuackDroid)
 
-Files, apps, cleanup, screen and TV remote for Android, from a Windows PC.
+Manage an Android device from a Windows PC: copy files, install and remove apps, clean it up, see its screen and use a remote for Android TV.
 
 <br>
 
@@ -30,7 +30,7 @@ Files, apps, cleanup, screen and TV remote for Android, from a Windows PC.
 
 ## [Quack-HandlingEditor](https://github.com/alexspbraz/Quack-HandlingEditor)
 
-Tune a car's handling live in FiveM and export the XML.
+Tune a car's handling live in FiveM, then export it as XML.
 
 <br>
 
@@ -38,4 +38,4 @@ Tune a car's handling live in FiveM and export the XML.
 
 ## [Quack-CCTVEditor](https://github.com/alexspbraz/Quack-CCTVEditor)
 
-Place and adjust FiveM CCTV cameras in game and export the Lua.
+Place and adjust FiveM CCTV cameras in game, then export them as Lua.
