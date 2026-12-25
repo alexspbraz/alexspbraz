@@ -18,11 +18,11 @@ IPTV player with a TV guide for Windows and Android. You bring the playlist.
 
 <br>
 
-<a href="https://github.com/alexspbraz/QuackDroid"><img src="quackdroid.png" width="100%" alt="QuackDroid file panes and screen tools"></a>
+<a href="https://github.com/alexspbraz/QuackDroid"><img src="quackdroid.png" width="100%" alt="QuackDroid file panes and the Optimize tab"></a>
 
 ## [QuackDroid](https://github.com/alexspbraz/QuackDroid)
 
-Files, apps, screen and TV remote for Android, from a Windows PC.
+Files, apps, cleanup, screen and TV remote for Android, from a Windows PC.
 
 <br>
 
