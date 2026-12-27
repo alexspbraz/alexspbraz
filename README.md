@@ -18,7 +18,7 @@ IPTV player with a TV guide, for Windows and Android. You bring the playlist.
 
 <br>
 
-<a href="https://github.com/alexspbraz/QuackDroid"><img src="quackdroid.png" width="100%" alt="QuackDroid file panes and the Optimize tab"></a>
+<a href="https://github.com/alexspbraz/QuackDroid"><img src="quackdroid-home.png" width="100%" alt="QuackDroid home and file panes"></a>
 
 ## [QuackDroid](https://github.com/alexspbraz/QuackDroid)
 
