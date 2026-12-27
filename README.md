@@ -39,3 +39,11 @@ Tune a car's handling live in FiveM, then export it as XML.
 ## [Quack-CCTVEditor](https://github.com/alexspbraz/Quack-CCTVEditor)
 
 Place and adjust FiveM CCTV cameras in game, then export them as Lua.
+
+<br>
+
+<a href="https://github.com/alexspbraz/Quack-ConflictTool"><img src="conflicttool.png" width="100%" alt="Quack-ConflictTool: the conflict list in game, with differing collision drawn in red"></a>
+
+## [Quack-ConflictTool](https://github.com/alexspbraz/Quack-ConflictTool)
+
+Find map conflicts between the resources on a FiveM server and fix the ones that are safe to fix.
