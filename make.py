@@ -80,4 +80,4 @@ scene("quacktv.png", card, "#D9A21B", [("main", 1090, 90, 80), ("android-live", 
 scene("quackdroid.png", card, "#12806A", [("files", 1000, 600, 60), ("optimize", 1000, 90, 130)])
 scene("handling.png", card, "#D6438C", [("compare", 660, 890, 130), ("tune", 660, 140, 70)])
 scene("cctv.png", card, "#3D74C4", [("edit", 660, 890, 130), ("saved", 660, 140, 70)])
-scene("conflicttool.png", card, "#B5472F", [("conflict-game", 1420, 136, 80)])
+scene("conflicttool.png", card, "#B5472F", [("conflict-game", 830, 40, 85), ("conflict-editor", 746, 906, 68)])
