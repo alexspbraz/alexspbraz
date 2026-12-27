@@ -42,7 +42,7 @@ Place and adjust FiveM CCTV cameras in game, then export them as Lua.
 
 <br>
 
-<a href="https://github.com/alexspbraz/Quack-ConflictTool"><img src="conflicttool-menu.png" width="100%" alt="Quack-ConflictTool: the conflict list in game, with differing collision drawn in red"></a>
+<a href="https://github.com/alexspbraz/Quack-ConflictTool"><img src="conflicttool-menu.png" width="100%" alt="Quack-ConflictTool: the conflict list with one conflict open, and conflicts grouped by pair of maps"></a>
 
 ## [Quack-ConflictTool](https://github.com/alexspbraz/Quack-ConflictTool)
 
