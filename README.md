@@ -22,7 +22,7 @@ IPTV player with a TV guide, for Windows and Android. You bring the playlist.
 
 ## [QuackDroid](https://github.com/alexspbraz/QuackDroid)
 
-Manage an Android device from a Windows PC: copy files, install and remove apps, clean it up, see its screen and use a remote for Android TV.
+Manage an Android device from a Windows PC: copy files (even without USB debugging), install and remove apps, clean it up, see its screen and use a remote for Android TV.
 
 <br>
 
